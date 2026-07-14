@@ -1,0 +1,55 @@
+﻿@model QuanLySieuThiMiniWeb.NhanVien
+@{
+    ViewBag.Title = "Cấp Tài Khoản Mới";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow">
+            <div class="card-header bg-success text-white">
+                <h5 class="mb-0"><i class="fa-solid fa-user-shield me-2"></i>CẤP QUYỀN TRUY CẬP</h5>
+            </div>
+            <div class="card-body">
+                @if (ViewBag.Error != null)
+                {
+                    <div class="alert alert-danger">@ViewBag.Error</div>
+                }
+
+                @using (Html.BeginForm())
+                {
+                    @Html.AntiForgeryToken()
+
+                    <div class="mb-3">
+                        <label class="fw-bold">Họ và Tên Nhân Viên</label>
+                        @Html.TextBoxFor(m => m.HoTen, new { @class = "form-control", @required = "required" })
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="fw-bold">Tên Đăng Nhập (Username)</label>
+                            @Html.TextBoxFor(m => m.TenDangNhap, new { @class = "form-control", @required = "required" })
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="fw-bold">Mật Khẩu</label>
+                            @Html.TextBoxFor(m => m.MatKhau, new { @class = "form-control", @type = "text", @required = "required" })
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="fw-bold">Phân Quyền</label>
+                        <select name="Quyen" class="form-select">
+                            <option value="NhanVien">Nhân Viên (Chỉ Bán Hàng)</option>
+                            <option value="Admin">Admin (Toàn Quyền)</option>
+                        </select>
+                    </div>
+
+                    <div class="text-end">
+                        <a href="@Url.Action("Index")" class="btn btn-secondary">Hủy</a>
+                        <button type="submit" class="btn btn-success fw-bold">Tạo Tài Khoản</button>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>

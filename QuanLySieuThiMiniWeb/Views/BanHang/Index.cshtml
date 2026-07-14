@@ -1,0 +1,144 @@
+﻿@using QuanLySieuThiMiniWeb.Models
+@{
+    ViewBag.Title = "Bán Hàng";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+
+    var listSP = ViewBag.ListSanPham as List<SanPham>;
+    var gioHang = ViewBag.GioHang as List<ChiTietGioHang>;
+    int tongTien = ViewBag.TongTien != null ? (int)ViewBag.TongTien : 0;
+}
+
+<div class="row h-100">
+    <div class="col-md-8">
+        <div class="card h-100 shadow-sm">
+            <div class="card-header bg-white p-3">
+                @using (Html.BeginForm("Index", "BanHang", FormMethod.Get))
+                {
+                    <div class="input-group">
+                        <button class="btn btn-primary text-white" type="submit">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </button>
+
+                        <input type="text" name="tuKhoa"
+                               class="form-control"
+                               placeholder="Nhập tên sản phẩm..."
+                               value="@ViewBag.TuKhoa">
+
+                        @if (!string.IsNullOrEmpty(ViewBag.TuKhoa))
+                        {
+                            <a href="@Url.Action("Index")" class="btn btn-secondary" title="Xóa tìm kiếm">
+                                <i class="fa-solid fa-xmark"></i>
+                            </a>
+                        }
+                    </div>
+                }
+            </div>
+            <div class="card-body bg-light" style="overflow-y: auto; max-height: 700px;">
+                <div class="row g-3">
+                    @foreach (var sp in listSP)
+                    {
+                        <div class="col-md-3 col-sm-6">
+                            <div class="card h-100 border-0 shadow-sm product-card">
+                                <div class="card-body text-center">
+                                    <div class="text-center mb-3">
+                                        <img src="@Url.Content("~/Content/HinhAnh/" + (sp.AnhSP ?? "default.png"))"
+                                             style="width: 100px; height: 100px; object-fit: contain;" />
+                                    </div>
+                                    <h6 class="card-title text-truncate" title="@sp.TenSP">@sp.TenSP</h6>
+                                    <p class="card-text fw-bold text-danger">@string.Format("{0:#,##0}", sp.GiaBan)</p>
+
+
+
+                                    @using (Html.BeginForm("ThemVaoGio", "BanHang", FormMethod.Get))
+                                    {
+                                        <input type="hidden" name="maSP" value="@sp.MaSP" />
+
+                                        <div class="input-group input-group-sm mb-2">
+                                            <input type="number" name="soLuongMua" class="form-control text-center" value="1" min="1" max="@sp.SoLuongTon">
+
+                                            <button type="submit" class="btn btn-primary">
+                                                <i class="fa-solid fa-plus"></i>
+                                            </button>
+                                        </div>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card h-100 shadow">
+            <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
+                <h5 class="mb-0"><i class="fa-solid fa-cart-shopping me-2"></i>Giỏ Hàng</h5>
+                <span class="badge bg-light text-dark">@gioHang.Count món</span>
+            </div>
+            <div class="card-body p-0 d-flex flex-column">
+
+                <div class="table-responsive flex-grow-1" style="max-height: 400px; overflow-y: auto;">
+                    <table class="table table-striped mb-0 align-middle">
+                        <thead class="table-light sticky-top">
+                            <tr>
+                                <th>Tên SP</th>
+                                <th class="text-center">SL</th>
+                                <th class="text-end">Thành tiền</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @if (gioHang.Count > 0)
+                            {
+                                foreach (var item in gioHang)
+                                {
+                                    <tr>
+                                        <td><small class="fw-bold">@item.TenSP</small></td>
+                                        <td class="text-center">
+                                            <span class="badge bg-secondary">@item.SoLuong</span>
+                                        </td>
+                                        <td class="text-end">@string.Format("{0:#,##0}", item.ThanhTien)</td>
+                                        <td class="text-center">
+                                            <a href="@Url.Action("XoaKhoiGio", new { maSP = item.MaSP })" class="text-danger">
+                                                <i class="fa-solid fa-trash"></i>
+                                            </a>
+                                        </td>
+                                    </tr>
+                                }
+                            }
+                            else
+                            {
+                                <tr><td colspan="4" class="text-center text-muted py-5">Chưa có sản phẩm nào</td></tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="p-3 border-top bg-light">
+                    <div class="d-flex justify-content-between mb-3">
+                        <span class="h5">TỔNG CỘNG:</span>
+                        <span class="h4 text-danger fw-bold">@string.Format("{0:#,##0}", tongTien) đ</span>
+                    </div>
+
+                    @using (Html.BeginForm("ThanhToan", "BanHang", FormMethod.Post))
+                    {
+                        <button type="submit" class="btn btn-success btn-lg fw-bold w-100"
+                                @(gioHang.Count == 0 ? "disabled" : "")>
+                            <i class="fa-solid fa-money-bill-wave me-2"></i> THANH TOÁN NGAY
+                        </button>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Tự động Focus vào ô tìm kiếm khi vừa vào trang
+        document.addEventListener("DOMContentLoaded", function() {
+            document.querySelector("input[name='tuKhoa']").focus();
+        });
+    </script>
+}

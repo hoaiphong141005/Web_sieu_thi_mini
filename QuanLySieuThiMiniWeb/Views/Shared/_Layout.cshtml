@@ -1,0 +1,209 @@
+﻿@{
+    var user = Session["User"] as QuanLySieuThiMiniWeb.NhanVien;
+}
+
+
+
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewBag.Title - Quản Lý Siêu Thị Mini HUIT</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+
+    <style>
+        body {
+            background-color: #f8f9fa; /* Màu nền xám nhẹ cho dịu mắt */
+        }
+
+        .navbar {
+            box-shadow: 0 2px 4px rgba(0,0,0,.1); /* Đổ bóng cho menu */
+        }
+
+        .card {
+            box-shadow: 0 0.125rem 0.25rem rgba(0,0,0,.075);
+            border: none;
+            margin-bottom: 20px;
+        }
+
+        .footer {
+            background: white;
+            padding: 20px 0;
+            margin-top: 50px;
+            border-top: 1px solid #dee2e6;
+        }
+
+        .navbar {
+            z-index: 9999 !important; /* Bắt thanh menu nổi lên trên tất cả */
+        }
+
+        .dropdown-menu {
+            z-index: 10000 !important; /* Menu con còn phải nổi hơn nữa */
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="@Url.Action("Index", "Home")">
+                <i class="fa-solid fa-store me-2"></i> SIÊU THỊ MINI HUIT
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="@Url.Action("Index", "Home")">
+                            <i class="fa-solid fa-house"></i> Trang chủ
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active fw-bold" href="@Url.Action("Index", "BanHang")">
+                            <i class="fa-solid fa-cart-shopping"></i> Bán Hàng
+                        </a>
+                    </li>
+
+                    @if (user != null && user.Quyen == "Admin")
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link" href="@Url.Action("Index", "SanPham")">
+                                <i class="fa-solid fa-box-open"></i> Sản Phẩm
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="@Url.Action("Index", "NhapKho")">
+                                <i class="fa-solid fa-truck-fast"></i> Nhập Kho
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="@Url.Action("Index", "NhanVien")">Nhân Sự</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="@Url.Action("Index", "BaoCao")">
+                                <i class="fa-solid fa-chart-line"></i> Báo Cáo
+                            </a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Lịch Sử</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="@Url.Action("BanHang", "LichSu")">Lịch sử Bán Hàng</a></li>
+                                <li><a class="dropdown-item" href="@Url.Action("NhapKho", "LichSu")">Lịch sử Nhập Kho</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="@Url.Action("Index", "NhaCungCap")">
+                                <i></i> Nhà Cung Cấp
+                            </a>
+                        </li>
+                    }
+                </ul>
+
+
+                <ul class="navbar-nav ms-auto">
+                    @if (Session["User"] != null)
+                    {
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle fw-bold text-white" href="#" id="userDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="fa-solid fa-circle-user fa-lg me-1"></i>
+                                Xin chào, @Session["HoTen"]
+                            </a>
+
+                            <ul class="dropdown-menu dropdown-menu-end animate slideIn" aria-labelledby="userDropdown">
+
+                                <li>
+                                    <a class="dropdown-item" href="@Url.Action("HoSoCaNhan", "Account")">
+                                        <i class="fa-solid fa-gear me-2 text-primary"></i> Cài đặt tài khoản
+                                    </a>
+                                </li>
+
+                                <li><hr class="dropdown-divider"></li>
+
+                                <li>
+                                    <a class="dropdown-item text-danger fw-bold" href="@Url.Action("DangXuat", "Account")">
+                                        <i class="fa-solid fa-right-from-bracket me-2"></i> Đăng xuất
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                    }
+                    else
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="@Url.Action("DangNhap", "Account")">
+                                <i class="fa-solid fa-key me-1"></i> Đăng nhập
+                            </a>
+                        </li>
+                    }
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4" style="min-height: 600px;">
+        @if (TempData["SuccessMessage"] != null)
+        {
+            <div class="alert alert-success alert-dismissible fade show" role="alert">
+                <i class="fa-solid fa-check-circle me-2"></i> @TempData["SuccessMessage"]
+                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+            </div>
+        }
+        @if (TempData["ErrorMessage"] != null)
+        {
+            <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                <i class="fa-solid fa-circle-exclamation me-2"></i> @TempData["ErrorMessage"]
+                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+            </div>
+        }
+
+        @RenderBody()
+    </div>
+
+    <footer class="footer text-center text-muted">
+        <div class="container">
+            <p class="mb-0">&copy; @DateTime.Now.Year - Hệ thống quản lý Siêu Thị Mini - Đồ án SQL</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="https://npmcdn.com/flatpickr/dist/l10n/vn.js"></script>
+    <script>
+        // Tìm tất cả ô input type="date" và biến nó thành Flatpickr
+        flatpickr("input[type=date]", {
+            dateFormat: "Y-m-d", // Định dạng lưu xuống code (Giữ nguyên cái này để Controller hiểu)
+            altInput: true,      // Bật chế độ hiển thị khác với lưu
+            altFormat: "d/m/Y",  // (Hiện Ngày/Tháng/Năm)
+            locale: "vn",        // Tiếng Việt
+            allowInput: true
+        });
+    </script>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script>
+        // Tự động ẩn thông báo alert sau 3 giây
+        setTimeout(function () {
+            $('.alert').alert('close');
+        }, 3000);
+    </script>
+
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

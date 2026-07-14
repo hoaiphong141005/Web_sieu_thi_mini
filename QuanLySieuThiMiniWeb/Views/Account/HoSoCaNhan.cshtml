@@ -1,0 +1,60 @@
+﻿@model QuanLySieuThiMiniWeb.NhanVien
+@{
+    ViewBag.Title = "Hồ Sơ Cá Nhân";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow">
+                <div class="card-header bg-primary text-white text-center py-4">
+                    <div class="mb-3">
+                        <i class="fa-solid fa-user-astronaut fa-4x border border-3 border-white rounded-circle p-3"></i>
+                    </div>
+                    <h3 class="fw-bold mb-0">@Model.HoTen</h3>
+                    <span class="badge bg-warning text-dark mt-2">@Model.Quyen</span>
+                </div>
+
+                <div class="card-body p-4">
+                    <h5 class="mb-4 text-muted border-bottom pb-2">
+                        <i class="fa-solid fa-circle-info me-2"></i>Thông tin tài khoản
+                    </h5>
+
+                    <div class="mb-3 row">
+                        <label class="col-sm-4 col-form-label fw-bold">Mã Nhân Viên:</label>
+                        <div class="col-sm-8">
+                            <input type="text" readonly class="form-control-plaintext" value="#@Model.MaNV">
+                        </div>
+                        </div>
+
+                    <div class="mb-3 row">
+                        <label class="col-sm-4 col-form-label fw-bold">Tên Đăng Nhập:</label>
+                        <div class="col-sm-8">
+                            <input type="text" readonly class="form-control-plaintext fw-bold text-primary" value="@Model.TenDangNhap">
+                        </div>
+                    </div>
+
+                    <div class="mb-3 row">
+                        <label class="col-sm-4 col-form-label fw-bold">Mật khẩu:</label>
+                        <div class="col-sm-8">
+                            <input type="password" readonly class="form-control-plaintext" value="@Model.MatKhau">
+                            <small class="text-muted">(Đã ẩn vì lý do bảo mật)</small>
+                        </div>
+                    </div>
+
+                    <div class="d-grid gap-2 mt-4">
+                        
+                            <a href="@Url.Action("DoiMatKhau", "Account")" class="btn btn-outline-primary">
+                                <i class="fa-solid fa-key me-2"></i> Đổi mật khẩu
+                            </a>
+                      
+                        <a href="@Url.Action("DangXuat")" class="btn btn-danger">
+                            <i class="fa-solid fa-right-from-bracket me-2"></i> Đăng xuất
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

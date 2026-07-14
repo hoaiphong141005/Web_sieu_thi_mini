@@ -1,0 +1,152 @@
+﻿@model List<SanPham>
+@{
+    ViewBag.Title = "Quản Lý Sản Phẩm";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@if (ViewBag.ThongBao != null)
+{
+    <div class="alert alert-warning">
+        <i class="fa-solid fa-triangle-exclamation"></i> @ViewBag.ThongBao
+    </div>
+}
+
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h3 class="text-primary fw-bold"><i class="fa-solid fa-box-open me-2"></i>DANH SÁCH SẢN PHẨM</h3>
+    
+        <a href="@Url.Action("Them","SanPham")" class="btn btn-success shadow-sm">
+            <i class="fa-solid fa-plus me-2"></i>Thêm Sản Phẩm Mới
+        </a>
+        
+    
+</div>
+
+<div class="card shadow-sm">
+    <div class="card-header bg-white py-3">
+        <div class="row">
+            <div class="col-md-4">
+                @using (Html.BeginForm("Index", "SanPham", FormMethod.Get))
+                {
+                    <div class="input-group">
+                        <input type="text" name="tuKhoa"
+                               class="form-control"
+                               placeholder="Nhập tên sản phẩm cần tìm..."
+                               value="@ViewBag.TuKhoa"> <button type="submit" class="btn btn-primary">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </button>
+
+                        @if (ViewBag.TuKhoa != null)
+                        {
+                            <a href="@Url.Action("Index")" class="btn btn-secondary" title="Hủy tìm">
+                                <i class="fa-solid fa-rotate-left"></i>
+                            </a>
+                        }
+                    </div>
+                }
+            </div>
+            <div class="col-md-8 text-end">
+                <div class="btn-group">
+                    <a href="@Url.Action("Index", new { tuKhoa = ViewBag.TuKhoa })"
+                       class="btn btn-outline-secondary @(ViewBag.Filter == null ? "active" : "")">
+                        Tất cả
+                    </a>
+
+                    <a href="@Url.Action("Index", new { tuKhoa = ViewBag.TuKhoa, filter = "saphet" })"
+                       class="btn btn-outline-secondary @(ViewBag.Filter == "saphet" ? "active" : "")">
+                        Sắp hết hàng
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="card-body p-0">
+        <div class="table-responsive">
+            <table class="table table-hover table-bordered mb-0 align-middle">
+                <thead class="table-light">
+                    <tr>
+                        <th class="text-center" width="50">#ID</th>
+                        <th>Hình</th>
+                        <th>Tên Sản Phẩm</th>
+                        <th>Đơn Vị</th>
+                        <th class="text-end">Giá Nhập</th>
+                        <th class="text-end">Giá Bán</th>
+                        <th class="text-center">Tồn Kho</th>
+                        <th class="text-center" width="150">Thao Tác</th>
+                    </tr>
+                </thead>
+                <tbody>
+
+
+                    @if (Model != null && Model.Any())
+                    {
+
+                        foreach (var item in Model)
+                        {
+                            <tr>
+                                <td class="text-center">@item.MaSP</td>
+                                
+                                <td class="text-center">
+                                    <img src="@Url.Content("~/Content/HinhAnh/" + (item.AnhSP ?? "default.png"))" style="width: 50px; height: 50px; object-fit: cover; border-radius: 5px;" />
+                                </td>
+                                <td class="fw-bold">@item.TenSP</td>
+                                <td>@item.DonViTinh</td>
+                                <td class="text-end">@string.Format("{0:#,##0}", item.GiaNhap)</td>
+                                <td class="text-end text-primary fw-bold">@string.Format("{0:#,##0}", item.GiaBan)</td>
+                                <td class="text-center">
+                                    @if (item.SoLuongTon < 10)
+                                    {
+                                        <span class="badge bg-danger">@item.SoLuongTon (Sắp hết)</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-success">@item.SoLuongTon</span>
+                                    }
+                                </td>
+                                <td class="text-center">
+                                    <a href="@Url.Action("Sua","SanPham",new {id = @item.MaSP})" class="btn btn-sm btn-warning text-white" title="Sửa"><i class="fa-solid fa-pen-to-square"></i></a>
+                                    <a href="@Url.Action("Xoa","SanPham",new {id = @item.MaSP})" class="btn btn-sm btn-danger" title="Xóa"><i class="fa-solid fa-trash"></i></a>
+                                </td>
+                            </tr>
+                        }
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="7" class="text-center text-muted py-4">
+                                Chưa có sản phẩm nào trong kho.
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div class="card-footer bg-white">
+        <nav>
+            @if (ViewBag.TotalPages > 1) // Chỉ hiện khi có nhiều hơn 1 trang
+            {
+                <nav aria-label="Page navigation" class="mt-3">
+                    <ul class="pagination justify-content-end mb-0">
+
+                        <li class="page-item @(ViewBag.PageNumber == 1 ? "disabled" : "")">
+                            <a class="page-link" href="@Url.Action("Index", new { page = ViewBag.PageNumber - 1, tuKhoa = ViewBag.TuKhoa, filter = ViewBag.Filter })">Trước</a>
+                        </li>
+
+                        @for (int i = 1; i <= ViewBag.TotalPages; i++)
+                        {
+                            <li class="page-item @(ViewBag.PageNumber == i ? "active" : "")">
+                                <a class="page-link" href="@Url.Action("Index", new { page = i, tuKhoa = ViewBag.TuKhoa, filter = ViewBag.Filter })">@i</a>
+                            </li>
+                        }
+
+                        <li class="page-item @(ViewBag.PageNumber == ViewBag.TotalPages ? "disabled" : "")">
+                            <a class="page-link" href="@Url.Action("Index", new { page = ViewBag.PageNumber + 1, tuKhoa = ViewBag.TuKhoa, filter = ViewBag.Filter })">Sau</a>
+                        </li>
+
+                    </ul>
+                </nav>
+            }
+        </nav>
+    </div>
+</div>

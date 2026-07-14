@@ -1,0 +1,577 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\quanlysieuthiminiweb\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\quanlysieuthiminiweb\\controllers\\banhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\controllers\\banhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\quanlysieuthiminiweb\\controllers\\sanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\controllers\\sanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\quanlysieuthiminiweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|e:\\he quan tri csdl\\doan\\quanlysieuthiminiweb\\quanlysieuthiminiweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|e:\\he quan tri csdl\\doan\\quanlysieuthiminiweb\\quanlysieuthiminiweb\\views\\nhacungcap\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\views\\nhacungcap\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|e:\\he quan tri csdl\\doan\\quanlysieuthiminiweb\\quanlysieuthiminiweb\\controllers\\nhacungcapcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\controllers\\nhacungcapcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\quanlysieuthiminiweb\\qlsieuthimodel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\qlsieuthimodel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|e:\\he quan tri csdl\\doan\\quanlysieuthiminiweb\\quanlysieuthiminiweb\\views\\nhacungcap\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\views\\nhacungcap\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\quanlysieuthiminiweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\quanlysieuthiminiweb\\controllers\\nhapkhocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\controllers\\nhapkhocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\quanlysieuthiminiweb\\views\\sanpham\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\views\\sanpham\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\quanlysieuthiminiweb\\views\\sanpham\\them.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\views\\sanpham\\them.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\quanlysieuthiminiweb\\views\\account\\doimatkhau.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\views\\account\\doimatkhau.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\quanlysieuthiminiweb\\views\\banhang\\inhoadon.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\views\\banhang\\inhoadon.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\quanlysieuthiminiweb\\controllers\\baocaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\controllers\\baocaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\quanlysieuthiminiweb\\controllers\\lichsucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\controllers\\lichsucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\quanlysieuthiminiweb\\controllers\\nhanviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\controllers\\nhanviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\quanlysieuthiminiweb\\views\\nhapkho\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\views\\nhapkho\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\quanlysieuthiminiweb\\models\\chitietnhapkho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\models\\chitietnhapkho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\quanlysieuthiminiweb\\views\\baocao\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\views\\baocao\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\quanlysieuthiminiweb\\views\\banhang\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\views\\banhang\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\quanlysieuthiminiweb\\views\\account\\hosocanhan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\views\\account\\hosocanhan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\quanlysieuthiminiweb\\views\\lichsu\\nhapkho.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\views\\lichsu\\nhapkho.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\quanlysieuthiminiweb\\views\\lichsu\\chitietnhapkho.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\views\\lichsu\\chitietnhapkho.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\quanlysieuthiminiweb\\views\\lichsu\\chitietbanhang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\views\\lichsu\\chitietbanhang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\quanlysieuthiminiweb\\views\\lichsu\\banhang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\views\\lichsu\\banhang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\quanlysieuthiminiweb\\views\\sanpham\\sua.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\views\\sanpham\\sua.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\quanlysieuthiminiweb\\views\\nhanvien\\them.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\views\\nhanvien\\them.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\quanlysieuthiminiweb\\views\\nhanvien\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\views\\nhanvien\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\quanlysieuthiminiweb\\views\\account\\dangky.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\views\\account\\dangky.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\quanlysieuthiminiweb\\views\\account\\dangnhap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\views\\account\\dangnhap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\quanlysieuthiminiweb\\models\\phanquyen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\models\\phanquyen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\quanlysieuthiminiweb\\models\\chitietgiohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{159225FE-942A-4951-A2DD-71EE6FF53C5E}|QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb.csproj|solutionrelative:quanlysieuthiminiweb\\models\\chitietgiohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 25,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\NhaCungCap\\Create.cshtml",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Views\\NhaCungCap\\Create.cshtml",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\NhaCungCap\\Create.cshtml",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Views\\NhaCungCap\\Create.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAkwBwAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T00:45:11.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\NhaCungCap\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Views\\NhaCungCap\\Index.cshtml",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\NhaCungCap\\Index.cshtml",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Views\\NhaCungCap\\Index.cshtml",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T00:44:04.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NhaCungCapController.cs",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Controllers\\NhaCungCapController.cs",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Controllers\\NhaCungCapController.cs",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Controllers\\NhaCungCapController.cs",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Controllers\\NhaCungCapController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA1wB0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T00:43:23.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DoiMatKhau.cshtml",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\Account\\DoiMatKhau.cshtml",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Views\\Account\\DoiMatKhau.cshtml",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\Account\\DoiMatKhau.cshtml",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Views\\Account\\DoiMatKhau.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T14:12:51.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ChiTietBanHang.cshtml",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\LichSu\\ChiTietBanHang.cshtml",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Views\\LichSu\\ChiTietBanHang.cshtml",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\LichSu\\ChiTietBanHang.cshtml",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Views\\LichSu\\ChiTietBanHang.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAABoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T13:34:05.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ChiTietNhapKho.cshtml",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\LichSu\\ChiTietNhapKho.cshtml",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Views\\LichSu\\ChiTietNhapKho.cshtml",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\LichSu\\ChiTietNhapKho.cshtml",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Views\\LichSu\\ChiTietNhapKho.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAACcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T13:31:43.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "NhapKho.cshtml",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\LichSu\\NhapKho.cshtml",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Views\\LichSu\\NhapKho.cshtml",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\LichSu\\NhapKho.cshtml",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Views\\LichSu\\NhapKho.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T13:31:11.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "BanHang.cshtml",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\LichSu\\BanHang.cshtml",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Views\\LichSu\\BanHang.cshtml",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\LichSu\\BanHang.cshtml",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Views\\LichSu\\BanHang.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAowBkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T13:28:56.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LichSuController.cs",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Controllers\\LichSuController.cs",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Controllers\\LichSuController.cs",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Controllers\\LichSuController.cs",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Controllers\\LichSuController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwCQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T13:27:39.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Sua.cshtml",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\SanPham\\Sua.cshtml",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Views\\SanPham\\Sua.cshtml",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\SanPham\\Sua.cshtml",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Views\\SanPham\\Sua.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAYwB0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T11:30:42.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Them.cshtml",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\SanPham\\Them.cshtml",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Views\\SanPham\\Them.cshtml",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\SanPham\\Them.cshtml",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Views\\SanPham\\Them.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T11:29:55.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "InHoaDon.cshtml",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\BanHang\\InHoaDon.cshtml",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Views\\BanHang\\InHoaDon.cshtml",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\BanHang\\InHoaDon.cshtml",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Views\\BanHang\\InHoaDon.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAFsAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T11:12:33.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Them.cshtml",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\NhanVien\\Them.cshtml",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Views\\NhanVien\\Them.cshtml",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\NhanVien\\Them.cshtml",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Views\\NhanVien\\Them.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAD4vxwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T10:32:07.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\NhanVien\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Views\\NhanVien\\Index.cshtml",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\NhanVien\\Index.cshtml",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Views\\NhanVien\\Index.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAD4vxwAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T10:31:01.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "NhanVienController.cs",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Controllers\\NhanVienController.cs",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Controllers\\NhanVienController.cs",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Controllers\\NhanVienController.cs",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Controllers\\NhanVienController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T10:27:58.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "HoSoCaNhan.cshtml",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\Account\\HoSoCaNhan.cshtml",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Views\\Account\\HoSoCaNhan.cshtml",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\Account\\HoSoCaNhan.cshtml",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Views\\Account\\HoSoCaNhan.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAC4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T10:17:55.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "PhanQuyen.cs",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Models\\PhanQuyen.cs",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Models\\PhanQuyen.cs",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Models\\PhanQuyen.cs",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Models\\PhanQuyen.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T09:30:19.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\SanPham\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Views\\SanPham\\Index.cshtml",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\SanPham\\Index.cshtml",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Views\\SanPham\\Index.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAcwFkAAABxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T09:12:58.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SanPhamController.cs",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Controllers\\SanPhamController.cs",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Controllers\\SanPhamController.cs",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Controllers\\SanPhamController.cs",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Controllers\\SanPhamController.cs",
+              "ViewState": "AgIAALsAAAAAAAAAAAAAABgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T08:21:28.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\NhapKho\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Views\\NhapKho\\Index.cshtml",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\NhapKho\\Index.cshtml",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Views\\NhapKho\\Index.cshtml",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAgwI0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T08:48:15.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NhapKhoController.cs",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Controllers\\NhapKhoController.cs",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Controllers\\NhapKhoController.cs",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Controllers\\NhapKhoController.cs",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Controllers\\NhapKhoController.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAgwFUAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T08:45:14.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ChiTietNhapKho.cs",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Models\\ChiTietNhapKho.cs",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Models\\ChiTietNhapKho.cs",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Models\\ChiTietNhapKho.cs",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Models\\ChiTietNhapKho.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T08:43:46.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DangKy.cshtml",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\Account\\DangKy.cshtml",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Views\\Account\\DangKy.cshtml",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\Account\\DangKy.cshtml",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Views\\Account\\DangKy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T08:35:42.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DangNhap.cshtml",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\Account\\DangNhap.cshtml",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Views\\Account\\DangNhap.cshtml",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\Account\\DangNhap.cshtml",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Views\\Account\\DangNhap.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T08:33:12.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Controllers\\AccountController.cs",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAAAEgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T08:31:19.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\BaoCao\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Views\\BaoCao\\Index.cshtml",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\BaoCao\\Index.cshtml",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Views\\BaoCao\\Index.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAcwCQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T08:23:34.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BaoCaoController.cs",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Controllers\\BaoCaoController.cs",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Controllers\\BaoCaoController.cs",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Controllers\\BaoCaoController.cs",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Controllers\\BaoCaoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T08:22:28.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\BanHang\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Views\\BanHang\\Index.cshtml",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\BanHang\\Index.cshtml",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Views\\BanHang\\Index.cshtml",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAowI8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T07:58:27.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ChiTietGioHang.cs",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Models\\ChiTietGioHang.cs",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Models\\ChiTietGioHang.cs",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Models\\ChiTietGioHang.cs",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Models\\ChiTietGioHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T07:50:15.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "QLSieuThiModel.edmx [Diagram1]",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\QLSieuThiModel.edmx",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\QLSieuThiModel.edmx",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\QLSieuThiModel.edmx [Diagram1]",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\QLSieuThiModel.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-11-22T06:35:34.554Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAAGwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T06:17:36.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Views\\Home\\Index.cshtml",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAIwHoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T06:17:02.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Controllers\\HomeController.cs",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAADYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T06:16:49.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BanHangController.cs",
+              "DocumentMoniker": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Controllers\\BanHangController.cs",
+              "RelativeDocumentMoniker": "QuanLySieuThiMiniWeb\\Controllers\\BanHangController.cs",
+              "ToolTip": "E:\\He Quan Tri CSDL\\DoAn\\QuanLySieuThiMiniWeb\\QuanLySieuThiMiniWeb\\Controllers\\BanHangController.cs",
+              "RelativeToolTip": "QuanLySieuThiMiniWeb\\Controllers\\BanHangController.cs",
+              "ViewState": "AgIAALEAAAAAAAAAAAAowCIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T06:14:52.202Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

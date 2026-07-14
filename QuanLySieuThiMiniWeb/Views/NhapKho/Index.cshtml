@@ -1,0 +1,173 @@
+﻿@using QuanLySieuThiMiniWeb.Models
+@{
+    ViewBag.Title = "Nhập Kho Hàng Hóa";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    var listSP = ViewBag.ListSanPham as List<SanPham>;
+    var phieuNhap = ViewBag.PhieuNhap as List<ChiTietNhapKho>;
+    int tongTien = ViewBag.TongTien != null ? (int)ViewBag.TongTien : 0;
+}
+
+<div class="row">
+    <div class="col-md-7">
+        <div class="card shadow-sm mb-3">
+            <div class="card-body bg-light">
+                @using (Html.BeginForm("Index", "NhapKho", FormMethod.Get, new { id = "formLocNCC" }))
+                {
+                    <label class="fw-bold mb-2">Bạn muốn nhập hàng của ai?</label>
+                    @Html.DropDownList("maNCC", (SelectList)ViewBag.NhaCungCap, "-- Chọn Nhà Cung Cấp --",
+                        new { @class = "form-select border-primary", @onchange = "document.getElementById('formLocNCC').submit();" })
+                }
+            </div>
+        </div>
+
+        <div class="card shadow-sm">
+            <div class="card-header bg-success text-white fw-bold">DANH SÁCH SẢN PHẨM</div>
+            <div class="card-body" style="height: 500px; overflow-y: auto;">
+                @if (ViewBag.MaNCCDaChon == null)
+                {
+                    <div class="text-center text-muted py-5">
+                        <i class="fa-solid fa-arrow-up fa-3x mb-3"></i>
+                        <h5>Vui lòng chọn Nhà Cung Cấp ở trên để hiện sản phẩm!</h5>
+                    </div>
+                }
+                else
+                {
+            <table class="table table-bordered">
+                <thead class="table-light sticky-top">
+                    <tr>
+                        <th>Sản phẩm</th>
+                        <th>Giá nhập</th>
+                        <th class="text-center" style="width: 80px;">SL</th>
+                        <th class="text-center" style="width: 50px;"></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (listSP != null && listSP.Any())
+                    {
+                        foreach (var sp in listSP)
+                        {
+                            <tr>
+                                <td class="align-middle">
+                                    <div class="fw-bold">@sp.TenSP</div>
+                                    <small class="text-muted">Tồn: <span class="fw-bold text-primary">@sp.SoLuongTon</span></small>
+                                </td>
+
+                                <td class="align-middle">
+                                    <input type="number"
+                                           name="giaNhap"
+                                           class="form-control form-control-sm"
+                                           value="@sp.GiaNhap"
+                                           min="0"
+                                           form="frm_@sp.MaSP" />
+                                </td>
+
+                                <td class="align-middle">
+                                    <input type="number"
+                                           name="soLuongNhap"
+                                           class="form-control form-control-sm text-center"
+                                           value="10"
+                                           min="1"
+                                           form="frm_@sp.MaSP" />
+                                </td>
+
+                                <td class="align-middle text-center">
+                                    @using (Html.BeginForm("ThemVaoPhieu", "NhapKho", FormMethod.Post, new { id = "frm_" + sp.MaSP }))
+                                    {
+                                        <input type="hidden" name="maSP" value="@sp.MaSP" />
+
+                                        <input type="hidden" name="maNCC" value="@ViewBag.MaNCCDaChon" />
+
+                                        <button class="btn btn-success btn-sm" title="Thêm vào phiếu">
+                                            <i class="fa-solid fa-plus"></i>
+                                        </button>
+                                    }
+                                </td>
+                            </tr>
+                        }
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="4" class="text-center text-muted py-4">
+                                Không có sản phẩm nào thuộc nhà cung cấp này.
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+                }
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-5">
+        <div class="card shadow">
+
+            <div class="card-header bg-primary text-white fw-bold">
+                PHIẾU NHẬP KHO (@(phieuNhap.Count) món)
+            </div>
+            <div class="card-body p-0">
+                <table class="table table-striped mb-0 text-small">
+                    <thead>
+                        <tr>
+                            <th>Tên SP</th>
+                            <th>Giá</th>
+                            <th>SL</th>
+                            <th>Tổng</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in phieuNhap)
+                        {
+                            <tr>
+                                <td><small class="fw-bold">@item.TenSP</small></td>
+                                <td>@string.Format("{0:#,##0}", item.DonGiaNhap)</td>
+                                <td class="text-center">@item.SoLuong</td>
+                                <td>@string.Format("{0:#,##0}", item.ThanhTien)</td>
+                                <td class="text-center">
+                                    <a href="@Url.Action("XoaKhoiPhieu", new { maSP = item.MaSP, maNCC = ViewBag.MaNCCDaChon })"
+                                       class="text-danger" title="Xóa món này">
+                                        <i class="fa-solid fa-times"></i>
+                                    </a>
+                                </td>
+                            </tr>
+                        }
+                        @if (phieuNhap.Count == 0)
+                        {
+                            <tr><td colspan="5" class="text-center text-muted py-3">Chưa có món nào</td></tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+
+            <hr />
+            <div class="d-flex justify-content-between align-items-center bg-light p-3 rounded border mb-3">
+                <span class="fw-bold text-secondary fs-5">TỔNG TIỀN NHẬP:</span>
+                <span class="fw-bold text-danger fs-3">@string.Format("{0:#,##0}", tongTien) đ</span>
+            </div>
+
+            @using (Html.BeginForm("LuuPhieuNhap", "NhapKho", FormMethod.Post))
+            {
+                <input type="hidden" name="maNCC" value="@ViewBag.MaNCCDaChon" />
+
+                if (ViewBag.MaNCCDaChon != null)
+                {
+                    <div class="alert alert-info mt-2">
+                        <strong>NCC:</strong> Đang nhập của nhà cung cấp này
+                    </div>
+
+                    <button class="btn btn-primary w-100 mt-2 fw-bold p-3">
+                        <i class="fa-solid fa-floppy-disk"></i> LƯU PHIẾU NHẬP
+                    </button>
+                }
+                else
+                {
+                    <button class="btn btn-secondary w-100 mt-2 fw-bold p-3" disabled>
+                        CHƯA CHỌN NHÀ CUNG CẤP
+                    </button>
+                }
+            }
+        </div>
+    </div>
+</div>

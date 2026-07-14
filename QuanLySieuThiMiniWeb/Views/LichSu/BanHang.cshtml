@@ -1,0 +1,42 @@
+﻿@model IEnumerable<QuanLySieuThiMiniWeb.HoaDon>
+@{
+    ViewBag.Title = "Lịch Sử Bán Hàng";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h3 class="text-primary fw-bold mb-3"><i class="fa-solid fa-clock-rotate-left me-2"></i>LỊCH SỬ GIAO DỊCH BÁN HÀNG</h3>
+
+<div class="card shadow">
+    <div class="card-body">
+        <table class="table table-hover table-bordered">
+            <thead class="table-dark">
+                <tr>
+                    <th>Mã HĐ</th>
+                    <th>Thời gian</th>
+                    <th>Thu ngân</th>
+                    <th class="text-end">Tổng tiền</th>
+                    <th class="text-center">Chi tiết</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>#@item.MaHD</td>
+                        <td>@item.NgayLap.ToString("dd/MM/yyyy HH:mm")</td>
+                        <td>@(item.NhanVien != null ? item.NhanVien.HoTen : "Admin")</td>
+                        <td class="text-end fw-bold text-success">@string.Format("{0:#,##0}", item.TongTien) đ</td>
+                        <td class="text-center">
+                            <a href="@Url.Action("ChiTietBanHang", new { id = item.MaHD })" class="btn btn-sm btn-info text-white">
+                                <i class="fa-solid fa-eye"></i> Xem
+                            </a>
+                            <a href="@Url.Action("InHoaDon", "BanHang", new { id = item.MaHD })" target="_blank" class="btn btn-sm btn-secondary">
+                                <i class="fa-solid fa-print"></i>
+                            </a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

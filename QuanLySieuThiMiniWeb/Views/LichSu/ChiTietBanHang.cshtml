@@ -1,0 +1,51 @@
+﻿@model HoaDon
+@{
+    ViewBag.Title = "Chi Tiết Hóa Đơn";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card shadow">
+            <div class="card-header bg-primary text-white d-flex justify-content-between">
+                <span class="fw-bold">HÓA ĐƠN #@Model.MaHD</span>
+                <span>@Model.NgayLap.ToString("dd/MM/yyyy HH:mm")</span>
+            </div>
+            <div class="card-body">
+                <p><strong>Thu ngân:</strong> @(Model.NhanVien != null ? Model.NhanVien.HoTen : "Admin")</p>
+
+                <table class="table table-striped">
+                    <thead>
+                        <tr>
+                            <th>Sản phẩm</th>
+                            <th class="text-center">SL</th>
+                            <th class="text-end">Đơn giá</th>
+                            <th class="text-end">Thành tiền</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var ct in Model.ChiTietHoaDon)
+                        {
+                            <tr>
+                                <td>@ct.SanPham.TenSP</td>
+                                <td class="text-center">@ct.SoLuong</td>
+                                <td class="text-end">@string.Format("{0:#,##0}", ct.DonGia)</td>
+                                <td class="text-end fw-bold">@string.Format("{0:#,##0}", ct.SoLuong * ct.DonGia)</td>
+                            </tr>
+                        }
+                    </tbody>
+                    <tfoot>
+                        <tr class="table-active">
+                            <td colspan="3" class="text-end fw-bold">TỔNG CỘNG:</td>
+                            <td class="text-end fw-bold text-danger fs-5">@string.Format("{0:#,##0}", Model.TongTien) đ</td>
+                        </tr>
+                    </tfoot>
+                </table>
+
+                <div class="text-center mt-3">
+                    <a href="@Url.Action("BanHang")" class="btn btn-secondary">Quay lại</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

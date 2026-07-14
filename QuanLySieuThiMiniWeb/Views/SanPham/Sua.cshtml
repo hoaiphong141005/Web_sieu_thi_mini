@@ -1,0 +1,68 @@
+﻿@model QuanLySieuThiMiniWeb.SanPham
+@{
+    ViewBag.Title = "Cập Nhật Sản Phẩm";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="card shadow-sm" style="max-width: 800px; margin: 0 auto;">
+    <div class="card-header bg-warning text-dark">
+        <h5 class="mb-0"><i class="fa-solid fa-pen-to-square me-2"></i>Cập Nhật Thông Tin</h5>
+    </div>
+    <div class="card-body">
+
+        @using (Html.BeginForm("Sua", "SanPham", FormMethod.Post, new { enctype = "multipart/form-data" }))
+        {
+            @Html.AntiForgeryToken()
+
+            @Html.HiddenFor(m => m.MaSP)
+
+        <div class="row g-3">
+            <div class="col-md-12">
+                <label class="form-label fw-bold">Tên sản phẩm</label>
+                @Html.TextBoxFor(m => m.TenSP, new { @class = "form-control", @required = "required" })
+            </div>
+
+            @Html.HiddenFor(m => m.AnhSP)
+
+            <div class="col-md-12 mt-3">
+                <label>Ảnh hiện tại:</label> <br />
+                <img src="~/Content/HinhAnh/@Model.AnhSP" style="height: 100px; border-radius: 5px;" />
+            </div>
+            <div class="col-md-12 mt-3">
+                <label class="form-label fw-bold">Ảnh Sản Phẩm</label>
+                <input type="file" name="uploadhinh" class="form-control" accept="image/*" />
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label fw-bold">Nhà Cung Cấp</label>
+                @Html.DropDownList("MaNCC", null, new { @class = "form-select" })
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label fw-bold">Đơn vị tính</label>
+                @Html.TextBoxFor(m => m.DonViTinh, new { @class = "form-control" })
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label fw-bold">Giá Nhập</label>
+                @Html.TextBoxFor(m => m.GiaNhap, new { @class = "form-control", @type = "number" })
+            </div>
+            <div class="col-md-6">
+                <label class="form-label fw-bold">Giá Bán</label>
+                @Html.TextBoxFor(m => m.GiaBan, new { @class = "form-control", @type = "number" })
+            </div>
+
+            <div class="col-md-12">
+                <label class="form-label fw-bold">Tồn kho hiện tại</label>
+                @Html.TextBoxFor(m => m.SoLuongTon, new { @class = "form-control", @type = "number" })
+                <small class="text-muted">Lưu ý: Nên dùng chức năng Nhập Kho để tăng số lượng chuẩn xác hơn.</small>
+            </div>
+        </div>
+
+            <div class="mt-4 text-end">
+                <a href="@Url.Action("Index")" class="btn btn-secondary me-2">Hủy bỏ</a>
+                <button type="submit" class="btn btn-warning fw-bold"><i class="fa-solid fa-save"></i> Lưu Thay Đổi</button>
+            </div>
+        }
+    </div>
+</div>

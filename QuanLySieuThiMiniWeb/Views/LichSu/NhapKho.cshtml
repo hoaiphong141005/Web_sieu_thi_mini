@@ -1,0 +1,39 @@
+﻿@model IEnumerable<QuanLySieuThiMiniWeb.PhieuNhap>
+@{
+    ViewBag.Title = "Lịch Sử Nhập Kho";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h3 class="text-success fw-bold mb-3"><i class="fa-solid fa-truck-ramp-box me-2"></i>LỊCH SỬ NHẬP KHO</h3>
+
+<div class="card shadow">
+    <div class="card-body">
+        <table class="table table-hover table-bordered">
+            <thead class="bg-success text-white">
+                <tr>
+                    <th>Mã PN</th>
+                    <th>Ngày nhập</th>
+                    <th>Người nhập</th>
+                    <th>Nhà cung cấp</th>
+                    <th class="text-center">Chi tiết</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>#@item.MaPN</td>
+                        <td>@item.NgayNhap.ToString("dd/MM/yyyy HH:mm")</td>
+                        <td>@(item.NhanVien != null ? item.NhanVien.HoTen : "Admin")</td>
+                        <td>@(item.NhaCungCap != null ? item.NhaCungCap.TenNCC : "N/A")</td>
+                        <td class="text-center">
+                            <a href="@Url.Action("ChiTietNhapKho", new { id = item.MaPN })" class="btn btn-sm btn-outline-success">
+                                <i class="fa-solid fa-list-check"></i> Xem món
+                            </a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

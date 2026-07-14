@@ -1,0 +1,129 @@
+﻿@model QuanLySieuThiMiniWeb.HoaDon
+@{
+    Layout = null; // QUAN TRỌNG: Để trang trắng tinh, chỉ in nội dung hóa đơn
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>In Hóa Đơn #@Model.MaHD</title>
+    <style>
+        /* Cấu hình khổ giấy in nhiệt (giống siêu thị) */
+        body {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: #555; /* Nền web tối để nổi bật tờ giấy */
+            display: flex;
+            justify-content: center;
+            padding-top: 20px;
+            margin: 0;
+        }
+        .bill-paper {
+            background: white;
+            width: 80mm; /* Khổ giấy 80mm thông dụng */
+            min-height: 200px;
+            padding: 15px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.5);
+        }
+        /* Các class canh chỉnh */
+        .text-center { text-align: center; }
+        .text-right { text-align: right; }
+        .fw-bold { font-weight: bold; }
+        .border-bottom { border-bottom: 1px dashed black; margin: 10px 0; }
+
+        table { width: 100%; font-size: 12px; }
+        td, th { padding: 5px 0; vertical-align: top; }
+
+        /* Nút bấm (Không in ra giấy) */
+        .action-buttons {
+            margin-top: 20px;
+            text-align: center;
+            border-top: 2px solid #eee;
+            padding-top: 10px;
+        }
+        .btn {
+            text-decoration: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            color: white;
+            font-family: sans-serif;
+            font-size: 12px;
+            margin: 0 5px;
+            display: inline-block;
+        }
+        .btn-print { background-color: #28a745; cursor: pointer; border: none; }
+        .btn-back { background-color: #007bff; }
+
+        /* Lệnh ẩn khi bấm Ctrl+P */
+        @@media print {
+            body { background: none; display: block; padding: 0; }
+            .bill-paper { width: 100%; box-shadow: none; padding: 0; }
+            .action-buttons { display: none; } /* Ẩn nút bấm khi in */
+        }
+    </style>
+</head>
+<body>
+    <div class="bill-paper">
+        <div class="text-center">
+            <h2 style="margin-bottom: 5px;">SIÊU THỊ MINI HUIT</h2>
+            <div style="font-size: 11px;">Đ/c: 140 Lê Trọng Tấn, Tây Thạnh, Tân Phú</div>
+            <div style="font-size: 11px;">Hotline: 0909.123.456</div>
+        </div>
+
+        <div class="border-bottom"></div>
+
+        <div style="font-size: 12px;">
+            <div>Số HĐ: <strong>#@Model.MaHD</strong></div>
+            <div>Ngày: @Model.NgayLap.ToString("dd/MM/yyyy HH:mm")</div>
+            <div>Thu ngân: @(Model.NhanVien != null ? Model.NhanVien.HoTen : "Admin")</div>
+        </div>
+
+        <div class="border-bottom"></div>
+
+        <table>
+            <thead>
+                <tr style="border-bottom: 1px solid #000;">
+                    <th style="text-align: left;">Tên hàng</th>
+                    <th style="width: 30px;" class="text-center">SL</th>
+                    <th class="text-right">Thành tiền</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model.ChiTietHoaDon)
+                {
+                    <tr>
+                        <td>
+                            @item.SanPham.TenSP
+                            <br>
+                            <i style="font-size: 10px;">(@string.Format("{0:#,##0}", item.DonGia))</i>
+                        </td>
+                        <td class="text-center">@item.SoLuong</td>
+                        <td class="text-right">@string.Format("{0:#,##0}", item.SoLuong * item.DonGia)</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+        <div class="border-bottom"></div>
+
+        <div style="display: flex; justify-content: space-between; font-size: 16px; font-weight: bold;">
+            <span>TỔNG CỘNG:</span>
+            <span>@string.Format("{0:#,##0}", Model.TongTien) đ</span>
+        </div>
+
+        <div style="margin-top: 20px; text-align: center; font-style: italic; font-size: 11px;">
+            <p>Cảm ơn quý khách & Hẹn gặp lại!</p>
+            <p>Wifi: SieuThiMini / Pass: 88888888</p>
+        </div>
+
+        <div class="action-buttons">
+            <button class="btn btn-print" onclick="window.print()">🖨️ In Hóa Đơn</button>
+            <a href="@Url.Action("Index", "BanHang")" class="btn btn-back">⬅ Tiếp tục bán hàng</a>
+        </div>
+    </div>
+
+    <script>window.onload = function() {
+            // window.print(); // Bỏ comment dòng này nếu muốn nó tự bật luôn
+        }</script>
+</body>
+</html>

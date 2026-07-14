@@ -1,0 +1,30 @@
+﻿@model SanPham
+
+@{
+    ViewBag.Title = "Xóa Sản Phẩm";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="card shadow-sm border-danger" style="max-width: 600px; margin: 50px auto;">
+    <div class="card-header bg-danger text-white">
+        <h5 class="mb-0"><i class="fa-solid fa-triangle-exclamation me-2"></i>Xác Nhận Xóa</h5>
+    </div>
+    <div class="card-body text-center">
+        <h4 class="text-danger mb-3">Bạn có chắc muốn xóa sản phẩm này?</h4>
+
+        <div class="bg-light border">
+            <h2 class="fw-bold text-dark">@Model.TenSP</h2>
+            <p class="mb-1">Đơn giá: <span class="fw-bold">@string.Format("{0:#,##0}", Model.GiaBan) đ</span></p>
+            <p>Tồn kho: <span class="badge bg-secondary">@Model.SoLuongTon</span></p>
+        </div>
+
+        <p class="text-muted">Hành động này không thể hoàn tác!</p>
+
+        @using (Html.BeginForm())
+        {
+            @Html.AntiForgeryToken()
+            <a href="@Url.Action("Index")" class="btn btn-secondary me-2">Không, quay lại</a>
+            <button type="submit" class="btn btn-danger fw-bold"><i class="fa-solid fa-trash"></i> Đồng ý Xóa</button>
+        }
+    </div>
+</div>

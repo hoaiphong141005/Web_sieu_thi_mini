@@ -1,0 +1,223 @@
+﻿@model List<QuanLySieuThiMiniWeb.HoaDon>
+@{
+    ViewBag.Title = "Trang chủ";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    var user = Session["User"] as QuanLySieuThiMiniWeb.NhanVien;
+}
+@if (TempData["Message"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show my-3">
+        <i class="fa-solid fa-check-circle me-2"></i> @TempData["Message"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+}
+
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger alert-dismissible fade show my-3">
+        <i class="fa-solid fa-triangle-exclamation me-2"></i> @TempData["Error"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+}
+
+@if (user!= null && user.Quyen =="Admin")
+{
+    <div class="mb-3 text-end">
+        @using (Html.BeginForm("BackupDatabase", "Home", FormMethod.Post))
+        {
+            <button type="submit" class="btn btn-warning shadow-sm" onclick="return confirm('Bạn có chắc muốn sao lưu dữ liệu không?');">
+                <i class="fa-solid fa-database me-2"></i>Sao Lưu Dữ Liệu
+            </button>
+        }
+    </div>
+}
+<div class="row mb-4">
+    <div class="col-12">
+        <h2 class="fw-bold text-primary"><i class="fa-solid fa-chart-pie me-2"></i>TỔNG QUAN KINH DOANH</h2>
+        <p class="text-muted">Số liệu báo cáo nhanh trong ngày hôm nay (@DateTime.Now.ToString("dd/MM/yyyy"))</p>
+    </div>
+</div>
+
+<div class="row g-3">
+    <div class="col-md-3">
+        <a href="@Url.Action("Index", "BaoCao")" class="text-decoration-none">
+            <div class="card text-white bg-primary h-100 shadow hover-scale">
+                <div class="card-body d-flex justify-content-between align-items-center">
+                    <div>
+                        <h6 class="card-title text-uppercase mb-1">Doanh Thu Hôm Nay</h6>
+                        <h3 class="fw-bold mb-0">@string.Format("{0:#,##0}", ViewBag.DoanhThu) đ</h3>
+                    </div>
+                    <i class="fa-solid fa-sack-dollar fa-3x opacity-50"></i>
+                </div>
+            </div>
+        </a>
+    </div>
+
+    <div class="col-md-3">
+        <a href="@Url.Action("BanHang", "LichSu")" class="text-decoration-none">
+            <div class="card text-white bg-success h-100 shadow hover-scale">
+                <div class="card-body d-flex justify-content-between align-items-center">
+                    <div>
+                        <h6 class="card-title text-uppercase mb-1">Đơn Hàng Mới</h6>
+                        <h3 class="fw-bold mb-0">@ViewBag.SoDonHang</h3>
+                    </div>
+                    <i class="fa-solid fa-cart-arrow-down fa-3x opacity-50"></i>
+                </div>
+            </div>
+        </a>
+    </div>
+
+    <div class="col-md-3">
+        <a href="@Url.Action("Index", "SanPham")" class="text-decoration-none">
+            <div class="card text-white bg-info h-100 shadow hover-scale">
+                <div class="card-body d-flex justify-content-between align-items-center">
+                    <div>
+                        <h6 class="card-title text-uppercase mb-1">Tổng Mã Sản Phẩm</h6>
+                        <h3 class="fw-bold mb-0">@ViewBag.TongSanPham</h3>
+                    </div>
+                    <i class="fa-solid fa-boxes-stacked fa-3x opacity-50"></i>
+                </div>
+            </div>
+        </a>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card text-white bg-danger h-100 shadow hover-scale"
+             style="cursor: pointer;"
+             data-bs-toggle="modal"
+             data-bs-target="#modalSapHetHang">
+
+            <div class="card-body d-flex justify-content-between align-items-center">
+                <div>
+                    <h6 class="card-title text-uppercase mb-1">Sắp Hết Hàng</h6>
+                    <h3 class="fw-bold mb-0">@ViewBag.SapHetHang</h3>
+                </div>
+                <i class="fa-solid fa-triangle-exclamation fa-3x opacity-50"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .hover-scale {
+        transition: transform 0.2s;
+    }
+
+        .hover-scale:hover {
+            transform: scale(1.05);
+            cursor: pointer;
+
+        }
+
+    .modal-backdrop {
+        z-index: 1040 !important; /* Lớp nền đen mờ */
+    }
+
+    .modal {
+        z-index: 1050 !important; /* Cái hộp Modal phải cao hơn Menu */
+    }
+
+
+    header, nav, .navbar {
+        z-index: 1030 !important;
+    }
+</style>
+
+<div class="row mt-4">
+    <div class="col-md-12">
+        <div class="card shadow-sm">
+            <div class="card-header bg-white py-3">
+                <h5 class="m-0 fw-bold text-primary"><i class="fa-solid fa-clock-rotate-left me-2"></i>5 Giao Dịch Gần Nhất</h5>
+            </div>
+            <div class="card-body p-0">
+                <div class="table-responsive">
+                    <table class="table table-bordered table-hover mb-0 align-middle">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Mã HĐ</th>
+                                <th>Người Lập</th>
+                                <th>Thời Gian</th>
+                                <th class="text-end">Tổng Tiền</th>
+                                <th class="text-center">Trạng Thái</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @if (Model != null && Model.Count > 0)
+                            {
+                                foreach (var item in Model)
+                                {
+                                    <tr>
+                                        <td><span class="fw-bold text-primary">#@item.MaHD</span></td>
+                                        <td>
+                                            @if (item.NhanVien != null)
+                                            {
+                                                <span>@item.NhanVien.HoTen</span>
+                                            }
+                                            else
+                                            {
+                                                <span class="text-muted">N/A</span>
+                                            }
+                                        </td>
+                                        <td>@item.NgayLap.ToString("dd/MM/yyyy HH:mm")</td>
+                                        <td class="text-end fw-bold text-success">@string.Format("{0:#,##0}", item.TongTien) đ</td>
+                                        <td class="text-center"><span class="badge bg-success">Hoàn thành</span></td>
+                                    </tr>
+                                }
+                            }
+                            else
+                            {
+                                <tr>
+                                    <td colspan="5" class="text-center text-muted py-4">Chưa có giao dịch nào</td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modalSapHetHang" tabindex="-1">
+    <div class="modal-dialog modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header bg-danger text-white">
+                <h5 class="modal-title fw-bold">
+                    <i class="fa-solid fa-triangle-exclamation me-2"></i>SẢN PHẨM SẮP HẾT
+                </h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body p-0">
+                <table class="table table-striped mb-0">
+                    <thead class="table-light sticky-top">
+                        <tr>
+                            <th>Tên sản phẩm</th>
+                            <th class="text-center">Tồn</th>
+                            <th class="text-end">Giá bán</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @if (ViewBag.ListSapHet != null)
+                        {
+                            foreach (var item in ViewBag.ListSapHet)
+                            {
+                                <tr>
+                                    <td>@item.TenSP</td>
+                                    <td class="text-center fw-bold text-danger">@item.SoLuongTon</td>
+                                    <td class="text-end">@string.Format("{0:#,##0}", item.GiaBan)</td>
+                                </tr>
+                            }
+                        }
+                    </tbody>
+                </table>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                @if (Session["Quyen"] != null && (int)Session["Quyen"] == 0)
+                {
+                    <a href="@Url.Action("Index", "NhapKho")" class="btn btn-primary">Đi Nhập Hàng</a>
+                }
+            </div>
+        </div>
+    </div>
+</div>
